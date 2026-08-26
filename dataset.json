@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "question": "What is RAG in generative AI?",
+    "reference_answer": "RAG stands for Retrieval-Augmented Generation. It retrieves relevant information from an external knowledge source and provides that context to an LLM to generate a more grounded answer."
+  },
+  {
+    "id": 2,
+    "question": "What is the purpose of a vector database?",
+    "reference_answer": "A vector database stores vector embeddings and allows efficient similarity search to retrieve information that is semantically similar to a query."
+  },
+  {
+    "id": 3,
+    "question": "What is a tokenizer in an LLM?",
+    "reference_answer": "A tokenizer converts text into tokens or token IDs that can be processed by a language model."
+  },
+  {
+    "id": 4,
+    "question": "What is the difference between a pretrained model and a fine-tuned model?",
+    "reference_answer": "A pretrained model has been trained on a large general dataset, while a fine-tuned model starts from a pretrained model and is additionally trained on a more specific dataset or task."
+  },
+  {
+    "id": 5,
+    "question": "What is temperature in LLM generation?",
+    "reference_answer": "Temperature controls the randomness of token selection during generation. Lower temperature generally produces more deterministic output, while higher temperature produces more diverse output."
+  },
+  {
+    "id": 6,
+    "question": "What is an embedding?",
+    "reference_answer": "An embedding is a numerical vector representation of data such as text that captures semantic information and can be used for similarity search."
+  },
+  {
+    "id": 7,
+    "question": "What is a context window?",
+    "reference_answer": "A context window is the maximum amount of input and output tokens that an LLM can process in a single request."
+  },
+  {
+    "id": 8,
+    "question": "What is prompt engineering?",
+    "reference_answer": "Prompt engineering is the process of designing and optimizing instructions given to an LLM to produce more reliable and useful outputs."
+  },
+  {
+    "id": 9,
+    "question": "What is few-shot prompting?",
+    "reference_answer": "Few-shot prompting provides the LLM with examples of inputs and desired outputs before asking it to perform a new task."
+  },
+  {
+    "id": 10,
+    "question": "What is the difference between zero-shot and few-shot prompting?",
+    "reference_answer": "Zero-shot prompting gives the model a task without examples, while few-shot prompting provides examples to guide the model's expected behavior."
+  },
+  {
+    "id": 11,
+    "question": "What is hallucination in an LLM?",
+    "reference_answer": "Hallucination occurs when an LLM generates information that is false, fabricated, or unsupported by the available evidence."
+  },
+  {
+    "id": 12,
+    "question": "What is groundedness in an LLM application?",
+    "reference_answer": "Groundedness measures whether a generated answer is supported by the provided context or source information."
+  },
+  {
+    "id": 13,
+    "question": "What is LLM-as-a-Judge?",
+    "reference_answer": "LLM-as-a-Judge uses one language model to evaluate the quality of another model's generated answer according to defined criteria."
+  },
+  {
+    "id": 14,
+    "question": "Why is LLM evaluation difficult?",
+    "reference_answer": "LLM evaluation is difficult because generated answers can be correct even when they use different wording, and quality involves multiple dimensions such as correctness, relevance, completeness, groundedness, and safety."
+  },
+  {
+    "id": 15,
+    "question": "What is streaming in an LLM API?",
+    "reference_answer": "Streaming sends generated output incrementally as tokens or chunks become available instead of waiting for the complete response."
+  },
+  {
+    "id": 16,
+    "question": "What is TTFT?",
+    "reference_answer": "TTFT stands for Time To First Token. It measures the time between sending a request and receiving the first generated token or response chunk."
+  },
+  {
+    "id": 17,
+    "question": "Why should API keys not be hard-coded?",
+    "reference_answer": "API keys should not be hard-coded because source code can be exposed or committed to repositories, potentially allowing unauthorized access and unexpected costs."
+  },
+  {
+    "id": 18,
+    "question": "What is structured output from an LLM?",
+    "reference_answer": "Structured output constrains an LLM response to a machine-readable format such as JSON with a predefined schema."
+  },
+  {
+    "id": 19,
+    "question": "Why should LLM-generated JSON be validated?",
+    "reference_answer": "LLM-generated JSON should be validated because the model can produce missing fields, incorrect types, or unexpected values that can cause application errors."
+  },
+  {
+    "id": 20,
+    "question": "How can LLM application cost be reduced?",
+    "reference_answer": "LLM application cost can be reduced by minimizing unnecessary input and output tokens, using appropriate models, caching repeated requests, and monitoring token usage."
+  }
+]
